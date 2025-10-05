@@ -1,0 +1,21 @@
+{
+  "name": "tana-clipper-v2",
+  "version": "0.1.0",
+  "description": "Chrome extension that captures page selections and outputs Tana Paste.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "lint": "echo 'lint step pending'"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.257",
+    "@types/node": "^20.11.30",
+    "esbuild": "^0.21.5",
+    "typescript": "^5.6.2"
+  },
+  "dependencies": {
+    "turndown": "^7.1.2"
+  }
+}
